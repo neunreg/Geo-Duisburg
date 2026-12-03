@@ -1,17 +1,6 @@
-# Duisburg 2045: Stadtentwicklungskonzept
+# Duisburg 2045
 
-Geographie, Klasse 13. Recherche- und Planungsstand 3. Dezember 2026.
-
-## Auftrag und Vorgaben
-
-Rolle: kommunales Planungsteam. Entwerft eine nachhaltige Stadtentwicklung für Duisburg von 2027 bis 2045.
-
-**Leitfrage:** Wie kann Duisburg unter Berücksichtigung ökologischer, sozialer und ökonomischer Anforderungen den industriellen Strukturwandel für eine zukunftsfähige Stadtentwicklung nutzen?
-
-Gefordert sind eine begründete Stadtanalyse mit drei Herausforderungen, ein Leitbild, mindestens vier verortete Maßnahmen auf einer Stadtkarte, alle drei Nachhaltigkeitsdimensionen, Wechselwirkungen und Zielkonflikte, ein Finanzierungs- und Zeitplan, drei messbare Indikatoren sowie ein Urteil zu Umsetzbarkeit und Grenzen. Investitionen und Folgekosten getrennt ausweisen. Kurz-, mittel- und langfristig planen. Präsentation und Handout mit nachvollziehbaren Quellen.
-
-
-## Recherchierte Ausgangslage
+## Ausgangslage
 
 ![Kraftwerk Walsum und Rheinfähre](assets/kraftwerk-walsum.jpg)
 
@@ -40,8 +29,6 @@ Gefordert sind eine begründete Stadtanalyse mit drei Herausforderungen, ein Lei
 ## Vier eigene Maßnahmen
 
 ![Stadtkarte mit den vier Maßnahmenstandorten](assets/stadtkarte-duisburg.png)
-
-Kartengrundlage © Stadt Duisburg, Geoportal. Eigene Standortmarkierungen.
 
 ### 1. Marxloh - Weiterbildung am Campus
 
@@ -151,7 +138,7 @@ Kartengrundlage © Stadt Duisburg, Geoportal. Eigene Standortmarkierungen.
 
 **Urteil:** Weiterbildung ist früh machbar. Bau- und Hafenprojekte hängen von Gutachten, Nachfrage und gesicherter Finanzierung ab. Die Stadt kann Flächennutzung, Infrastruktur und Kooperationen beeinflussen. Stahlkonzernentscheidungen, Energiepreise und die Nachfrage auf dem Gütermarkt bleiben nur teilweise steuerbar.
 
-## Sachquellen mit direkten Links
+## Quellen
 
 - **[K] Stadt Duisburg:** [Kohleausstieg und Strukturwandel (inkl. Foto der Fähre Walsum)](https://www.duisburg.de/microsites/wirtschaft/projekte-themen/Kohleausstieg-und-Strukturwandel)
 
@@ -183,11 +170,13 @@ Kartengrundlage © Stadt Duisburg, Geoportal. Eigene Standortmarkierungen.
 
 - **[Q] Bundesagentur für Arbeit:** [Förderung beruflicher Weiterbildung](https://www.arbeitsagentur.de/karriere-und-weiterbildung/foerderung-beschaeftigte)
 
-- **[O] Geoportal der Stadt Duisburg:** [Stadtplan graublau (Kartengrundlage)](https://geoportal.duisburg.de/arcgisserver/rest/services/Stadtplaene/Stadtplan_Aktuell_GrBl/MapServer)
+- **[O] Geoportal der Stadt Duisburg:** [Stadtplan](https://geoportal.duisburg.de/arcgisserver/rest/services/Stadtplaene/Stadtplan_Aktuell_GrBl/MapServer)
 
 - **[F] Harald Lordick:** [Rheinpark Duisburg-Uferpromenade, 2010, CC BY-SA 3.0 (Ausschnitt)](https://commons.wikimedia.org/wiki/File:Rheinpark_Duisburg-Uferpromenade.jpg)
 
 ## Bild- und Kartennachweise
+
+- [Stahlwerk Duisburg](assets/stahlwerk-duisburg.jpg), Foto aus der Datei 241025_TKS_001.jpg.
 
 - [Walsum-Foto, Nutzeranhang entspricht der Bildquelle Stadt Duisburg](https://www.duisburg.de/microsites/wirtschaft/projekte-themen/Kohleausstieg-und-Strukturwandel.php.media/110582/251030_Walsum_05.jpg.scaled/a333a6465d5073a72321af50616c2a4d.jpg)
 
@@ -207,7 +196,7 @@ Kartengrundlage © Stadt Duisburg, Geoportal. Eigene Standortmarkierungen.
 
 - [Stadt Duisburg, RuhrtalRadweg/Stratmann: Foto Rheinorange](https://www.duisburg.de/tourismus/stadt_erleben/highlights/rheinorange)
 
-- [Geoportal Duisburg: Stadtgrenze](https://geoportal.duisburg.de/arcgisserver/rest/services/OpenData/OpenData/MapServer/7). Kartenausschnitt in EPSG:25832: 331400, 5694200 bis 354200, 5711300. Eigene Standortmarkierungen. Kraftwerk Walsum als Kontextpunkt (341168, 5711070,45, Quelle LVR KuLaDig [G]).
+- [Geoportal Duisburg: Stadtgrenze](https://geoportal.duisburg.de/arcgisserver/rest/services/OpenData/OpenData/MapServer/7)
 
 ## Weitere Bilder
 

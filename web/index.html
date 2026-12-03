@@ -4,193 +4,120 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#edf0f1">
-  <meta name="description" content="Duisburg 2045. Eine Geographie-Präsentation über den Kohleausstieg, vier Stadtteile und den industriellen Strukturwandel.">
   <title>Duisburg 2045</title>
   <link rel="preconnect" href="https://api.fontshare.com">
   <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
   <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f%5B%5D=switzer%401&amp;display=swap">
-  <link rel="stylesheet" href="style.css">
-  <script src="presentation.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=8">
+  <script src="presentation.js?v=8" defer></script>
 </head>
 <body>
   <a class="skip" href="#slides">Zur Präsentation</a>
-  <div class="deck">
-    <main id="slides" tabindex="-1" aria-label="Präsentation Duisburg 2045">
-      <section class="slide cover" id="start" aria-labelledby="title-start"
-               data-speaker="Person A"
-               data-notes="Begrüßung &amp; Leitfrage vorstellen: Wie kann Duisburg den industriellen Strukturwandel bis 2045 ökologisch, sozial und wirtschaftlich nachhaltig nutzen? Wir präsentieren als kommunales Planungsteam vier konkrete Orte.">
-        <img src="../assets/rheinpark-hochfeld.jpg" alt="Blick aus dem RheinPark auf den Rhein und die Industriekulisse von Duisburg" fetchpriority="high">
-        <div class="cover-text">
-          <h1 id="title-start">Duisburg 2045</h1>
-        </div>
-      </section>
+  <main id="slides" tabindex="-1" aria-label="Präsentation Duisburg 2045">
+    <section class="slide cover" id="start" aria-labelledby="title-start"
+             data-speaker="Person 1 · Einstieg"
+             data-notes="Auf dem Foto sieht man, wie viel Platz die Stahlindustrie in Duisburg einnimmt. Ein paar Kilometer weiter, im RheinPark, gehen heute Leute spazieren, wo früher Industrie war. An solchen Orten sieht man, was Strukturwandel für eine Stadt bedeutet. Unsere Frage ist: Was kann Duisburg bis 2045 aus seinen alten Industrieflächen machen? Wir schauen darauf, wer dort arbeiten und wohnen kann und wie die Stadt mit Hitze und Starkregen umgeht.">
+      <img src="../assets/stahlwerk-duisburg.jpg" alt="Luftaufnahme des Duisburger Stahlwerks" fetchpriority="high">
+      <div class="cover-text"><h1 id="title-start">Duisburg 2045</h1></div>
+    </section>
 
-      <section class="slide photo-slide photo-wide" id="walsum" aria-labelledby="title-walsum"
-               data-speaker="Person A"
-               data-notes="Strukturwandel betrifft Kohle UND Stahl: 2008 schloss die letzte Zeche, bis 2038 endet die Kohleverstromung (§ 2 KVBG) – deshalb ist Duisburg im 5-StandorteProgramm. Gleichzeitig baut thyssenkrupp Steel auf Direktreduktion mit Wasserstoff (Lieferbeginn ab 2031) um.">
-        <div class="slide-copy">
-          <h2 id="title-walsum">Zeche und Kraftwerk</h2>
-          <dl class="facts">
-            <div><dt>2008</dt><dd>In Walsum schließt die letzte Duisburger Zeche.</dd></div>
-            <div><dt>2038</dt><dd>Bundesweite Frist für das Ende der Kohleverstromung.</dd></div>
-          </dl>
-        </div>
-        <img src="../assets/kraftwerk-walsum.jpg" alt="Steinkohlekraftwerk Walsum mit Kühlturm und Rheinfähre">
-      </section>
+    <section class="slide photo-slide photo-first" id="walsum" aria-labelledby="title-walsum"
+             data-speaker="Person 1 · Ausgangslage"
+             data-notes="Auf dem Foto sieht man das Kraftwerk Walsum. Die letzte Duisburger Zeche hat 2008 geschlossen. Für Kohlestrom gilt bundesweit spätestens Ende 2038 als Frist. Wegen des Kraftwerks ist Duisburg im 5-StandorteProgramm. Gleichzeitig baut thyssenkrupp seine Stahlproduktion um. Im November 2026 lag die Arbeitslosenquote hier 5,5 Prozentpunkte über NRW. Die Zahl zeigt den Unterschied, erklärt aber noch nicht, woher er kommt. Für unser Konzept sind drei Fragen wichtig: Welche Berufe werden gebraucht? Welche alten Flächen kann man sicher umbauen? Und wer kann sich die Wohnungen leisten, die dort entstehen?">
+      <div class="slide-copy">
+        <h2 id="title-walsum">Arbeit nach der Kohle</h2>
+        <p class="small">Arbeitslosenquote · November 2026</p>
+        <ul class="bars" aria-label="Arbeitslosenquote im Vergleich">
+          <li><span>Duisburg</span><i style="--width: 100%" aria-hidden="true"></i><strong>13,2 %</strong></li>
+          <li><span>Ruhrgebiet</span><i style="--width: 79.55%" aria-hidden="true"></i><strong>10,5 %</strong></li>
+          <li><span>NRW</span><i style="--width: 58.33%" aria-hidden="true"></i><strong>7,7 %</strong></li>
+        </ul>
+      </div>
+      <img src="../assets/kraftwerk-walsum.jpg" alt="Kraftwerk Walsum mit Kühlturm und Rheinfähre">
+    </section>
 
-      <section class="slide plain" id="ausgangslage" aria-labelledby="title-ausgangslage"
-               data-speaker="Person A"
-               data-notes="Zahlen November 2026 (Bundesagentur für Arbeit): Duisburg liegt 5,5 Prozentpunkte über NRW. Daraus leiten wir unsere drei zentralen Herausforderungen ab: Arbeit, Altlasten-Flächen sowie bezahlbares Wohnen und Klimaanpassung. Übergabe an Person B für Leitbild und Karte.">
-        <div>
-          <h2 id="title-ausgangslage">Arbeitslosigkeit im Vergleich</h2>
-          <ul class="bars" aria-label="Arbeitslosenquote im Vergleich">
-            <li><span>Duisburg</span><i style="--width: 100%" aria-hidden="true"></i><strong>13,2 %</strong></li>
-            <li><span>Ruhrgebiet</span><i style="--width: 79.55%" aria-hidden="true"></i><strong>10,5 %</strong></li>
-            <li><span>NRW</span><i style="--width: 58.33%" aria-hidden="true"></i><strong>7,7 %</strong></li>
-          </ul>
-          <p class="small">Arbeitslosenquote im November 2026. <a href="https://www.arbeitsagentur.de/vor-ort/datei/2026-26-anlage1_ba289210.pdf#page=3">Bundesagentur für Arbeit, S. 3</a></p>
-        </div>
-      </section>
+    <section class="slide photo-slide map-slide" id="karte" aria-labelledby="title-karte"
+             data-speaker="Person 2 · Karte"
+             data-notes="Auf der Karte sieht man, dass sich der Wandel auf mehrere Stadtteile verteilt. Im Norden ist Walsum eingezeichnet. Unser erster Vorschlag liegt am Campus in Marxloh. Am Rhein schauen wir auf Hochfeld und gegenüber auf das Hafengelände in Rheinhausen. Im Südosten liegt das frühere Ausbesserungswerk in Wedau. Wir setzen an Orten an, an denen es schon Gebäude, Gleise oder Betriebe gibt. Jetzt schauen wir zuerst auf Marxloh und Hochfeld.">
+      <div class="slide-copy">
+        <h2 id="title-karte">Vier Standorte</h2>
+        <ol class="places">
+          <li>Marxloh</li>
+          <li>Hochfeld</li>
+          <li>Rheinhausen</li>
+          <li>Wedau-Nord</li>
+        </ol>
+      </div>
+      <img src="../assets/stadtkarte-duisburg.png" alt="Karte mit den vier Standorten Marxloh, Hochfeld, Rheinhausen und Wedau-Nord">
+    </section>
 
-      <section class="slide plain challenges" id="aufgaben" aria-labelledby="title-aufgaben"
-               data-speaker="Person A"
-               data-notes="Welche Berufe braucht der Stahlumbau? Was kostet eine Bodensanierung? Wer kann sich die neuen Wohnungen leisten?">
-        <div>
-          <h2 id="title-aufgaben">Was Duisburg angehen muss</h2>
-          <div class="columns">
-            <article><img src="../assets/direktreduktionsanlage-baufeld.jpg" alt="Baufeld der Direktreduktionsanlage in Duisburg"><h3>Arbeit</h3><p>Beim Stahlumbau ändern sich die Anforderungen an Beschäftigte.</p></article>
-            <article><img src="../assets/rheinpark-uferpromenade.jpg" alt="Ehemals industriell genutztes Ufer im RheinPark"><h3>Flächen</h3><p>Belastete Böden können den Umbau verzögern.</p></article>
-            <article><img src="../assets/wohnen-in-hochfeld.jpg" alt="Wohnhäuser im Duisburger Stadtteil Hochfeld"><h3>Wohnen</h3><p>Bezahlbare Wohnungen brauchen auch Schutz vor Hitze und Starkregen.</p></article>
-          </div>
-        </div>
-      </section>
+    <section class="slide pair" id="marxloh" aria-label="Vorschläge für Marxloh und Hochfeld"
+             data-speaker="Person 2 · Marxloh und Hochfeld"
+             data-notes="Den Campus in Marxloh gibt es schon. Dort würden wir Kurse für Elektrotechnik und Instandhaltung anbieten. Den praktischen Teil übernehmen Betriebe, zum Beispiel im Hafen oder in Wedau. In Hochfeld plant die Stadt auf einem alten Walzwerksgelände das Quartier RheinOrt. Wir schlagen vor, im ersten Bauabschnitt 30 Prozent der neuen Mietwohnungen preis- und belegungsgebunden anzubieten. Außerdem soll ein Hektar versiegelte Fläche wieder offen werden. Dann kann dort mehr Wasser zurückgehalten werden, wenn der Boden dafür geeignet ist.">
+      <article>
+        <img src="../assets/campus-marxloh.jpg" alt="Das rote Gebäude des Campus Marxloh">
+        <div><h2>Marxloh</h2><p>Technikkurse mit Praxis im Betrieb</p></div>
+      </article>
+      <article id="hochfeld">
+        <img src="../assets/rheinort-luftbild.jpg" alt="Das frühere Walzwerksgelände am Rheinufer in Hochfeld">
+        <div><h2>Hochfeld</h2><p>30 % gebundene Mietwohnungen im ersten Bauabschnitt</p></div>
+      </article>
+    </section>
 
-      <section class="slide photo-slide map-slide" id="karte" aria-labelledby="title-karte"
-               data-speaker="Person B"
-               data-notes="Unser Leitbild in einem Satz: Alte Industrieflächen zuerst nutzen und Arbeit schaffen, die aus den Stadtteilen erreichbar ist. Auf der Karte (Geoportal Duisburg) zeigen wir vier gezielt gewählte Standorte entlang von Rhein und Bahn – von Nord nach Süd.">
-        <div class="slide-copy">
-          <h2 id="title-karte">Vier Vorschläge für Duisburg</h2>
-          <p>Vorhandene Flächen nutzen. Neue Arbeitsplätze für Duisburger erreichbar machen.</p>
-          <ol class="places">
-            <li><a href="#marxloh">Marxloh</a></li>
-            <li><a href="#hochfeld">Hochfeld</a></li>
-            <li><a href="#rheinhausen">Rheinhausen</a></li>
-            <li><a href="#wedau">Wedau-Nord</a></li>
-          </ol>
-        </div>
-        <img src="../assets/stadtkarte-duisburg.png" alt="Duisburg entlang des Rheins mit vier markierten Standorten und dem Kraftwerk Walsum">
-      </section>
+    <section class="slide pair" id="rheinhausen" aria-label="Vorschläge für Rheinhausen und Wedau"
+             data-speaker="Person 3 · Rheinhausen und Wedau"
+             data-notes="In Rheinhausen ist auf dem alten Krupp-Gelände der logport entstanden. Dort kommen Schiff, Bahn und Straße zusammen. Wir würden zwei regelmäßige Zugverbindungen testen und vorher und nachher die Lkw auf den Zufahrten zählen. Mehr Güterumschlag könnte sonst zusätzlichen Verkehr ins Viertel bringen. In Wedau wollen wir auf dem früheren Bahngelände Platz für 16 kleine Werkstätten schaffen. Dort könnten sich Betriebe teure Maschinen teilen und praktische Ausbildungsplätze anbieten.">
+      <article>
+        <img src="../assets/logport-rheinhausen.jpg" alt="Gleise, Kräne und Container am logport I">
+        <div><h2>Rheinhausen</h2><p>Zwei Güterzugverbindungen testen</p></div>
+      </article>
+      <article id="wedau">
+        <img src="../assets/wedau-ausbesserungswerk.jpg" alt="Luftbild vom ehemaligen Ausbesserungswerk in Wedau-Nord">
+        <div><h2>Wedau-Nord</h2><p>16 Werkstätten mit gemeinsamen Maschinen</p></div>
+      </article>
+    </section>
 
-      <section class="slide photo-slide photo-first" id="marxloh" aria-labelledby="title-marxloh"
-               data-speaker="Person B"
-               data-notes="Maßnahme 1 am im Juli 2026 eröffneten Campus Marxloh: Kurse für Elektrotechnik und Instandhaltung mit fester Praxisphase in Duisburger Betrieben. Ziel: direkt einsetzbare Qualifikation für Stahlwerk, Bahn und Handwerk.">
-        <div class="slide-copy">
-          <h2 id="title-marxloh">Technikkurse in Marxloh</h2>
-          <p>Elektrotechnik und Instandhaltung am Campus lernen. Die Praxis findet im Betrieb statt.</p>
-        </div>
-        <img src="../assets/campus-marxloh.jpg" alt="Das rote Campusgebäude in Marxloh">
-      </section>
+    <section class="slide plain" id="zeitplan" aria-labelledby="title-zeitplan"
+             data-speaker="Person 3 · Zeitplan"
+             data-notes="Ab 2027 können wir mit den ersten Kursen am Campus anfangen. Für die Bauprojekte muss erst klar sein, wie es um die Böden und Gebäude steht und ob die Betriebe mitmachen. Von 2031 bis 2037 würden wir den ersten Abschnitt in RheinOrt umsetzen, die Werkstätten einrichten und die Bahnverbindungen testen. Ab 2038 würden wir nur ausbauen, wo genug Nachfrage da ist. In Hochfeld muss man außerdem die bestehenden Mieten im Blick behalten. Die gebundenen Wohnungen helfen erst mal nur denen, die in den Neubau einziehen.">
+      <div>
+        <h2 id="title-zeitplan">Zeitplan</h2>
+        <dl class="columns timeline">
+          <div><dt>2027–2030</dt><dd>Kurse starten<br>Böden prüfen</dd></div>
+          <div><dt>2031–2037</dt><dd>Bauen<br>Güterzüge testen</dd></div>
+          <div><dt>2038–2045</dt><dd>Bei Bedarf ausbauen<br>Betrieb sichern</dd></div>
+        </dl>
+      </div>
+    </section>
 
-      <section class="slide photo-slide photo-wide" id="hochfeld" aria-labelledby="title-hochfeld"
-               data-speaker="Person B"
-               data-notes="Maßnahme 2 auf der ehemaligen Walzwerksfläche RheinOrt (ca. 25 ha) direkt am RheinPark: Im ersten Bauabschnitt 30 % preis- und belegungsgebundene Mietwohnungen anstreben, Altlasten sanieren und 1 ha für Bäume und Regenrückhalt entsiegeln.">
-        <div class="slide-copy">
-          <h2 id="title-hochfeld">Wohnungen auf altem Werksgelände</h2>
-          <p>Unser Vorschlag für RheinOrt in Hochfeld: 30 % der neuen Mietwohnungen im ersten Bauabschnitt preisgebunden anbieten.</p>
-        </div>
-        <img src="../assets/rheinort-luftbild.jpg" alt="Luftbild der ehemaligen Industriefläche RheinOrt am Rheinufer">
-      </section>
+    <section class="slide plain" id="kosten" aria-labelledby="title-kosten"
+             data-speaker="Person 4 · Kosten"
+             data-notes="Für unsere vier Vorschläge rechnen wir grob mit 31 bis 51 Millionen Euro für die Investitionen. Dazu kommen später etwa 1,55 bis 2,55 Millionen Euro im Jahr, zum Beispiel für das Personal, die Wartung und die Pflege der Flächen. Den Wohnungsbau selbst und den Umbau der Stahlwerke haben wir dabei nicht mitgerechnet. Welche Beträge Stadt, Eigentümer und Betriebe übernehmen, müsste man für jedes Projekt einzeln klären. Bei den öffentlichen Flächen käme zum Beispiel Städtebauförderung infrage.">
+      <div>
+        <h2 id="title-kosten">Kosten</h2>
+        <dl class="columns budget">
+          <div><dt>31–51</dt><dd>Mio. € Investitionen</dd></div>
+          <div><dt>1,55–2,55</dt><dd>Mio. € Folgekosten pro Jahr</dd></div>
+        </dl>
+      </div>
+    </section>
 
-      <section class="slide photo-slide" id="rheinhausen" aria-labelledby="title-rheinhausen"
-               data-speaker="Person A"
-               data-notes="Übergabe an Person A – Maßnahme 3 auf dem ehemaligen Krupp-Gelände (logport I, trimodal seit 1998): Zwei regelmäßige Bahnverbindungen mit festen Slots erproben, Engpässe beheben und Lkw-Zufahrten im Wohnumfeld gezielt kontrollieren.">
-        <div class="slide-copy">
-          <h2 id="title-rheinhausen">Güterzüge ab Rheinhausen</h2>
-          <p>Am logport I zwei regelmäßige Verbindungen testen. Lkw auf den Zufahrten vorher und nachher zählen.</p>
+    <section class="slide plain" id="ziele" aria-labelledby="title-ziele"
+             data-speaker="Person 4 · Ziele und Fazit"
+             data-notes="Am Ende prüfen wir drei Dinge. In RheinOrt messen wir die Fläche, die tatsächlich entsiegelt wurde. Beim Campus schauen wir sechs Monate nach Kursende, wer in Ausbildung oder sozialversicherungspflichtiger Arbeit ist. In Wedau sehen wir in den Mietverträgen nach, ob mindestens zwölf Werkstätten schon ein Jahr belegt sind. Wir würden mit den Kursen beginnen, weil der Campus schon da ist. Die größeren Vorhaben hängen von Nachfrage und Finanzierung ab. Der Stadt bleiben trotzdem Entscheidungen: Sie kann mitbestimmen, was auf den Flächen passiert und wie die Menschen im Viertel davon profitieren.">
+      <div>
+        <h2 id="title-ziele">Ziele für 2045</h2>
+        <dl class="columns outcomes">
+          <div><dt>1 ha</dt><dd>in RheinOrt entsiegelt</dd></div>
+          <div><dt>65 %</dt><dd>nach dem Kurs in Arbeit oder Ausbildung</dd></div>
+          <div><dt>12 von 16</dt><dd>Werkstätten seit einem Jahr belegt</dd></div>
+        </dl>
+        <div class="sources">
+          <a href="https://neunreg.github.io/Geo-Duisburg/handout.html">Handout und Quellen</a>
         </div>
-        <img src="../assets/logport-rheinhausen.jpg" alt="Container, Kräne und Gleise im Logistikterminal logport I">
-      </section>
-
-      <section class="slide photo-slide photo-wide" id="wedau" aria-labelledby="title-wedau"
-               data-speaker="Person A"
-               data-notes="Maßnahme 4 auf der ehemaligen Bahnfläche im Technologiequartier Wedau-Nord: Eine Bestandsfläche für 16 kleine Reparatur- und Handwerkswerkstätten umbauen, die sich teure Maschinen teilen – spart Kosten und stärkt Kreislaufwirtschaft.">
-        <div class="slide-copy">
-          <h2 id="title-wedau">16 Werkstätten für Wedau</h2>
-          <p>Im ehemaligen Bahngelände sollen sich kleine Betriebe Maschinen teilen.</p>
-        </div>
-        <img src="../assets/wedau-ausbesserungswerk.jpg" alt="Ehemaliges Bahn-Ausbesserungswerk in Wedau aus der Luft">
-      </section>
-
-      <section class="slide plain" id="zeitplan" aria-labelledby="title-zeitplan"
-               data-speaker="Person B"
-               data-notes="Umsetzung in drei realistischen Phasen: Erst Kurse starten und Boden/Nachfrage prüfen (geringes Risiko), dann 2031–2037 Hauptinvestitionen in Hochfeld, Wedau und Rheinhausen, ab 2038 nur bei nachgewiesenem Bedarf ausbauen.">
-        <div>
-          <h2 id="title-zeitplan">Was kommt wann?</h2>
-          <dl class="columns timeline">
-            <div><dt>2027–2030</dt><dd>Erste Kurse starten. Böden und Gebäude prüfen.</dd></div>
-            <div><dt>2031–2037</dt><dd>Ersten Abschnitt bauen. Güterzüge testen.</dd></div>
-            <div><dt>2038–2045</dt><dd>Bei Bedarf ausbauen. Betrieb und Pflege sichern.</dd></div>
-          </dl>
-        </div>
-      </section>
-
-      <section class="slide plain" id="kosten" aria-labelledby="title-kosten"
-               data-speaker="Person B"
-               data-notes="Wichtig: Wir trennen sauber zwischen einmaligen Investitionen (31–51 Mio. €) und jährlichen Folgekosten im Vollbetrieb (1,55–2,55 Mio. €/Jahr). Wohngebäude und Stahlwerksumbau laufen über eigene Budgets; Fördermittel sind Optionen, keine Zusagen.">
-        <div>
-          <h2 id="title-kosten">Was die vier Vorschläge kosten</h2>
-          <dl class="columns budget">
-            <div><dt>31–51</dt><dd>Mio. € Investitionen</dd></div>
-            <div><dt>1,55–2,55</dt><dd>Mio. € Folgekosten pro Jahr</dd></div>
-          </dl>
-          <p class="small">Eigene Schätzung zu Preisen von 2026. Stadt, Eigentümer und Betriebe teilen sich die Kosten. Fördermittel müssten bewilligt werden.</p>
-        </div>
-      </section>
-
-      <section class="slide photo-slide photo-first" id="abwaegung" aria-labelledby="title-abwaegung"
-               data-speaker="Person A"
-               data-notes="Ehrliche Abwägung: Unsere Maßnahmen greifen ineinander (Betriebe in Wedau/Rheinhausen bieten Praxisplätze für Marxloh). Aber es gibt zwei echte Zielkonflikte: Aufwertung kann Mieten treiben, mehr Umschlag kann Lkw-Lärm erhöhen – beides steuern wir aktiv gegen.">
-        <div class="slide-copy">
-          <h2 id="title-abwaegung">Was sich im Viertel ändert</h2>
-          <ul class="tradeoffs">
-            <li>Hafen und Werkstätten können Praxisplätze für die Kurse in Marxloh anbieten.</li>
-            <li>Ein neues Rheinquartier kann Bestandsmieten in Hochfeld nach oben treiben.</li>
-            <li>Mehr Fracht am Hafen kann mehr Lkw in die Nachbarschaft bringen.</li>
-          </ul>
-        </div>
-        <img src="../assets/campus-marxloh-eroeffnung.jpg" alt="Besucherinnen und Besucher bei der Eröffnung des Campus Marxloh">
-      </section>
-
-      <section class="slide plain" id="ziele" aria-labelledby="title-ziele"
-               data-speaker="Person A"
-               data-notes="Zur Erfolgskontrolle definieren wir drei harte, überprüfbare Indikatoren – je einen für Ökologie, Soziales und Ökonomie – mit klarer Messmethode ab 2027.">
-        <div>
-          <h2 id="title-ziele">Daran messen wir den Erfolg</h2>
-          <dl class="columns outcomes">
-            <div><dt>1 ha</dt><dd>in RheinOrt entsiegelt</dd></div>
-            <div><dt>65 %</dt><dd>sechs Monate nach Kursabschluss in Arbeit oder Ausbildung</dd></div>
-            <div><dt>12 von 16</dt><dd>Wedauer Werkstätten seit mindestens einem Jahr belegt</dd></div>
-          </dl>
-          <p class="small">Zielwerte für 2045.</p>
-        </div>
-      </section>
-
-      <section class="slide photo-slide" id="fazit" aria-labelledby="title-fazit"
-               data-speaker="Person B"
-               data-notes="Abschließendes Urteil &amp; Antwort auf die Leitfrage: Weiterbildung startet sofort; Bau- und Hafenprojekte hängen von Gutachten und Finanzierung ab. Die Stadt steuert Flächen und Zugänge – globale Energiepreise und Stahlkonzerne bleiben Grenzen. Vielen Dank!">
-        <div class="slide-copy">
-          <h2 id="title-fazit">Mit den Kursen anfangen</h2>
-          <p>Den Campus gibt es schon. Für die größeren Projekte brauchen wir Gutachten und Geld. Auf Energiepreise und Investitionen der Stahlwerke hat die Stadt wenig Einfluss.</p>
-          <div class="sources">
-            <a href="https://neunreg.github.io/Geo-Duisburg/handout.html">Handout</a>
-            <a href="https://neunreg.github.io/Geo-Duisburg/stadtentwicklungskonzept.html#sachquellen-mit-direkten-links">Nachweise und Quellen</a>
-          </div>
-        </div>
-        <img src="../assets/rheinorange.jpg" alt="Radfahrer an Rheinorange vor Duisburger Industriekulisse">
-      </section>
-    </main>
-
-  </div>
+      </div>
+    </section>
+  </main>
   <aside class="notes-panel" id="notes-panel" hidden aria-label="Sprechernotizen">
     <strong id="notes-speaker"></strong>
     <p id="notes-body"></p>

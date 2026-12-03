@@ -20,7 +20,7 @@ function navigate(index) {
 }
 
 function syncLocation() {
-  const index = slides.findIndex((slide) => "#" + slide.id === location.hash);
+  const index = locateSlide();
   if (location.hash && index < 0) return;
   show(Math.max(0, index));
   window.scrollTo(0, 0);
@@ -46,5 +46,10 @@ document.addEventListener("keydown", (event) => {
   else navigate(current + (key === "ArrowLeft" || key === "PageUp" ? -1 : 1));
 });
 
-show(Math.max(0, slides.findIndex((slide) => "#" + slide.id === location.hash)));
+function locateSlide() {
+  const target = document.getElementById(location.hash.slice(1));
+  return slides.indexOf(target?.closest(".slide"));
+}
+
+show(Math.max(0, locateSlide()));
 document.documentElement.classList.add("ready");

@@ -1,4 +1,4 @@
-# Duisburg 2045 - vollständiger KI-Export
+# Duisburg 2045: Stadtentwicklungskonzept
 
 Geographie, Klasse 13. Recherche- und Planungsstand 3. Dezember 2026.
 
@@ -10,9 +10,10 @@ Rolle: kommunales Planungsteam. Entwerft eine nachhaltige Stadtentwicklung für 
 
 Gefordert sind eine begründete Stadtanalyse mit drei Herausforderungen, ein Leitbild, mindestens vier verortete Maßnahmen auf einer Stadtkarte, alle drei Nachhaltigkeitsdimensionen, Wechselwirkungen und Zielkonflikte, ein Finanzierungs- und Zeitplan, drei messbare Indikatoren sowie ein Urteil zu Umsetzbarkeit und Grenzen. Investitionen und Folgekosten getrennt ausweisen. Kurz-, mittel- und langfristig planen. Präsentation und Handout mit nachvollziehbaren Quellen.
 
-**Gestaltung:** Deutsch auf Niveau der 13. Klasse, natürliche gesprochene Sprache. Die PowerPoint soll visuell und extrem textarm sein, möglichst ein echtes Foto und ein Titel pro Folie. Karte, Vergleich, Zeitplan, Kosten und Ziele dürfen knappe Beschriftungen tragen. Erklärungen und Quellen ins Handout und in die Notizen. Kohleausstieg als wichtiger Punkt im breiteren Strukturwandel. Das bereitgestellte Foto von Kraftwerk und Fähre Walsum gehört auf die Kohlefolie.
 
 ## Recherchierte Ausgangslage
+
+![Kraftwerk Walsum und Rheinfähre](assets/kraftwerk-walsum.jpg)
 
 - Die letzte Duisburger Zeche in Walsum schloss 2008 [G]. Der bundesweite Ausstieg aus Kohleverstromung soll nach § 2 KVBG spätestens Ende 2038 abgeschlossen sein [B]. Das Datum ist kein lokaler Stilllegungstermin für Walsum und betrifft keine Stahlhochöfen.
 
@@ -38,7 +39,13 @@ Gefordert sind eine begründete Stadtanalyse mit drei Herausforderungen, ein Lei
 
 ## Vier eigene Maßnahmen
 
+![Stadtkarte mit den vier Maßnahmenstandorten](assets/stadtkarte-duisburg.png)
+
+Kartengrundlage © Stadt Duisburg, Geoportal. Eigene Standortmarkierungen.
+
 ### 1. Marxloh - Weiterbildung am Campus
+
+![Campus Marxloh](assets/campus-marxloh.jpg)
 
 - Standort: Campus Marxloh. UTM 32N / EPSG:25832: 343706.0, 5708078.18.
 
@@ -58,6 +65,8 @@ Gefordert sind eine begründete Stadtanalyse mit drei Herausforderungen, ein Lei
 
 ### 2. Hochfeld - Bezahlbar wohnen am Rhein
 
+![Luftbild von RheinOrt](assets/rheinort-luftbild.jpg)
+
 - Standort: RheinOrt am RheinPark. UTM 32N / EPSG:25832: 343362.64, 5698272.2.
 
 - Ausgangslage: Die Stadt plant auf dem ehemaligen Walzwerksgelände das Quartier RheinOrt.
@@ -76,6 +85,8 @@ Gefordert sind eine begründete Stadtanalyse mit drei Herausforderungen, ein Lei
 
 ### 3. Rheinhausen - Mehr Fracht auf die Schiene
 
+![logport I in Rheinhausen](assets/logport-rheinhausen.jpg)
+
 - Standort: logport I. UTM 32N / EPSG:25832: 342124.5, 5696047.71.
 
 - Ausgangslage: Auf dem ehemaligen Krupp-Gelände verbindet logport I Schiff, Bahn und Straße.
@@ -93,6 +104,8 @@ Gefordert sind eine begründete Stadtanalyse mit drei Herausforderungen, ein Lei
 - Quellen für den Bestand: L.
 
 ### 4. Wedau-Nord - Platz für Reparaturbetriebe
+
+![Ehemaliges Ausbesserungswerk in Wedau](assets/wedau-ausbesserungswerk.jpg)
 
 - Standort: Technologiequartier. UTM 32N / EPSG:25832: 346841.87, 5696702.91.
 
@@ -137,102 +150,6 @@ Gefordert sind eine begründete Stadtanalyse mit drei Herausforderungen, ein Lei
 | Ökonomie | 12 von 16 Wedauer Werkstätten seit mindestens einem Jahr belegt | Betreiber prüft Mietverträge jährlich. Ausgangswert vor Projektbeginn 0. |
 
 **Urteil:** Weiterbildung ist früh machbar. Bau- und Hafenprojekte hängen von Gutachten, Nachfrage und gesicherter Finanzierung ab. Die Stadt kann Flächennutzung, Infrastruktur und Kooperationen beeinflussen. Stahlkonzernentscheidungen, Energiepreise und die Nachfrage auf dem Gütermarkt bleiben nur teilweise steuerbar.
-
-## Folienfolge und vollständiger Sprechtext
-
-### Folie 1 - Duisburg 2045
-
-Wenn man heute am RheinPark spazieren geht, bewegt man sich auf einem alten Industrieareal. Vor ein paar Jahrzehnten hätte man das Gelände ganz anders genutzt. Genau da setzt unsere Frage an. Wie kann Duisburg den Strukturwandel bis 2045 so nutzen, dass die Stadt wirtschaftlich auf eigenen Beinen steht und sich der Alltag in den Stadtteilen verbessert? Wir schauen dabei auf Umwelt, Arbeit und Wohnen.
-
-Belege: [F], [H]
-
-### Folie 2 - Kohleausstieg in Walsum
-
-Auf dem Foto sieht man das Kraftwerk Walsum und die Rheinfähre. In Walsum muss man zwei Dinge auseinanderhalten. Die letzte Duisburger Zeche schloss 2008. Der Ausstieg aus der Kohleverstromung betrifft die Kraftwerke. Bundesweit soll die Stromerzeugung aus Kohle laut Gesetz spätestens Ende 2038 auslaufen. Für Walsum selbst leiten wir daraus kein konkretes Abschaltdatum ab. Dass Duisburg im 5-StandorteProgramm ist, hängt mit diesem Kraftwerksstandort zusammen. Ein Beispiel für den Einsatz solcher Hilfen ist CellPort. Dort geht es um neue Technik für die Hafenlogistik.
-
-Belege: [K], [G], [B], [P]
-
-### Folie 3 - Arbeitslosenquote im November 2026
-
-Duisburg hatte Ende 2025 rund 506.500 Einwohner. Die Arbeitslosenquote lag im November 2026 bei 13,2 Prozent. In NRW insgesamt waren es im selben Monat 7,7 Prozent. Der Abstand beträgt also 5,5 Prozentpunkte. Daraus kann man die Ursachen der Arbeitslosigkeit nicht ablesen. Die Zahlen zeigen aber, warum für uns der Zugang zu Arbeit wichtig ist. Der Hafen ist nach wie vor ein Standortvorteil. Und bei thyssenkrupp geht es um einen weiteren Umbau: Die Direktreduktionsanlage soll einen Hochofen ersetzen. Wie schnell die CO₂-Emissionen sinken, hängt auch davon ab, welcher Wasserstoff verfügbar und bezahlbar ist.
-
-Belege: [Z], [A], [L], [S]
-
-### Folie 4 - Drei Herausforderungen
-
-Erstens verändern sich mit dem Kohleausstieg und dem Umbau der Stahlindustrie die Anforderungen an Beschäftigte. Ein neuer Arbeitsplatz hilft erst dann, wenn Leute aus Duisburg Zugang dazu bekommen. Zweitens können ehemalige Industrieflächen belastete Böden haben. Man muss deshalb früh klären, was dort sicher gebaut werden kann. Drittens geht es um die Frage, wer von einem neuen Quartier profitiert. Gerade in Hochfeld wollen wir, dass auch Haushalte mit wenig Einkommen Platz finden und dass Hitzeschutz schon beim Bau eingeplant wird.
-
-Belege: [K], [S], [H], [C]
-
-### Folie 5 - Vier Orte in Duisburg
-
-Wir wollen vorhandene Flächen und Gebäude zuerst nutzen. Neue Arbeitsplätze sollen für Duisburgerinnen und Duisburger erreichbar sein. Auf der Karte liegt Walsum ganz im Norden. Der graue Punkt ist das Kraftwerk. Die vier nummerierten Punkte zeigen unsere Vorschläge. In Marxloh geht es um Weiterbildung, in Hochfeld um Wohnen, auf der anderen Rheinseite um Güterverkehr und in Wedau-Nord um Werkstätten. Die Markierungen zeigen die Lage der Projekte. Die genauen Grundstücke würden in der Planung festgelegt.
-
-Belege: [K], [O], [M], [H], [L], [W]
-
-### Folie 6 - Weiterbildung in Marxloh
-
-Den Campus gibt es schon. Unser Vorschlag ist ein festes Programm für technische Berufe mit einer Praxisphase bei einem Betrieb. Ein Kurs in Elektrotechnik oder Instandhaltung kann auch dann weiterhelfen, wenn in der Stahlindustrie weniger Stellen entstehen. Die Fähigkeiten werden zum Beispiel bei Bahnbetrieben oder in Werkstätten gebraucht. Wir würden 2027 mit zwei Kursgruppen beginnen. Die Stadt organisiert das mit Berufskollegs, Arbeitsagentur und Betrieben. Für die Ausstattung prüfen wir zuerst, welche Räume und Geräte am Campus schon zur Verfügung stehen.
-
-Belege: [M], [Q]
-
-### Folie 7 - Wohnen am Rhein
-
-RheinOrt ist bereits ein Projekt der Stadt. Wir schlagen für einen ersten Bauabschnitt vor, 30 Prozent der neuen Mietwohnungen langfristig preis- und belegungsgebunden anzubieten. So entsteht ein konkreter Zugang für Haushalte mit niedrigem Einkommen. Gleichzeitig soll ein Hektar versiegelte Fläche zurückgebaut werden. Wo der Boden saniert und geeignet ist, kann Regen vor Ort versickern. Andernorts können abgedichtete Mulden Wasser zwischenspeichern. Erst nach Bodengutachten und gesicherter Finanzierung geben wir den Bauabschnitt frei.
-
-Belege: [H], [C], [R]
-
-### Folie 8 - Fracht auf die Schiene
-
-Das frühere Krupp-Gelände wird als logport I bereits für Logistik genutzt. Die Gleise sind ein Standortvorteil. Wir würden mit zwei regelmäßigen Bahnverbindungen anfangen. Dafür müssen mehrere Betriebe genügend Ladung bündeln und verlässliche Zeitfenster buchen. Die Stadt zählt mit dem Hafen vorher und nachher die Lkw auf den Zufahrten. Wenn mehr Züge fahren und zugleich mehr Lkw durch das Wohngebiet rollen, muss die Zufahrt nachgebessert werden. Und wenn sich keine feste Nachfrage findet, wird das Terminal dafür nicht ausgebaut.
-
-Belege: [L]
-
-### Folie 9 - Werkstätten für Wedau
-
-Wedau-Nord zeigt, dass Strukturhilfen auch an einem früheren Bahnstandort ansetzen können. Dort ist ein Technologiequartier geplant. Wir würden auf einer geeigneten Bestandsfläche Platz für 16 kleine Werkstätten schaffen. Ein Betrieb könnte zum Beispiel Motoren oder Bauteile überholen. Gemeinsam nutzbare Maschinen senken die Einstiegskosten. Die Werkstätten können Praxisplätze für die Kurse aus Marxloh anbieten. Bevor umgebaut wird, muss geklärt sein, welche Fläche sich eignet und ob Betriebe sie tatsächlich mieten wollen.
-
-Belege: [K], [W]
-
-### Folie 10 - Wer profitiert vom Umbau?
-
-Die Kurse in Marxloh funktionieren besser, wenn Betriebe im Hafen oder in Wedau schon vorher Praxisplätze zusagen. Die Betriebe gewinnen dadurch Bewerberinnen und Bewerber mit passenden Fähigkeiten. Zielkonflikte bleiben. Wenn die Lage am Rhein attraktiver wird, kann der Druck auf die Mieten auch in der Umgebung steigen. Belegungsbindungen helfen im Neubau, lösen das Problem im Bestand aber nur teilweise. In Rheinhausen kann mehr Güterumschlag zusätzlichen Lärm auslösen. Deshalb zählt für uns auch, wie der Verkehr durch die Wohnstraßen läuft.
-
-Belege: [H], [L]
-
-### Folie 11 - Zeitplan
-
-Von 2027 bis 2030 starten wir mit den Kursen und erfassen Ausgangswerte. Parallel werden in Hochfeld der Boden und in Wedau die Gebäude untersucht. Hafenbetriebe sollen belegen, dass es genug Fracht für zwei regelmäßige Verbindungen gibt. Von 2031 bis 2037 setzen wir die freigegebenen Bauabschnitte und Pilotvorhaben um. Von 2038 bis 2045 geht es vor allem darum, den Betrieb zu sichern und anhand der Ergebnisse nachzusteuern. So lassen sich die Kurse auch dann beginnen, wenn die großen Bauprojekte länger dauern.
-
-Eigene Planung.
-
-### Folie 12 - Was kostet der Umbau?
-
-Unser grober Rahmen liegt bei 31 bis 51 Millionen Euro für die Investitionen. Dazu kommen im Vollbetrieb jährlich 1,55 bis 2,55 Millionen Euro für laufende Ausgaben. Das sind Planungsannahmen zu Preisen von 2026. Sie verteilen sich auf Stadt, Träger und Betriebe. Beim Wohnen geht es hier um die öffentlichen Flächen und die Bodenmaßnahmen. Die Wohngebäude finanzieren die Wohnungsbauträger separat. Bei jeder Baustufe brauchen wir vor dem Start Zusagen für die Investition und dafür, wer spätere Kosten trägt. Das 5-StandorteProgramm ist ein Ansatz, den wir bei einem geeigneten Projekt prüfen können.
-
-Belege: [K], [J], [R], [Q]
-
-### Folie 13 - Drei Ziele für 2045
-
-Wir würden zu Beginn 2027 drei Ausgangswerte erheben. In Hochfeld zählt die Stadt die tatsächlich entsiegelte Fläche. Beim Kursprogramm geht es darum, wie viele nach einem halben Jahr in Ausbildung oder sozialversicherungspflichtiger Arbeit sind. Alle Abschlüsse zählen im Nenner mit, damit fehlende Rückmeldungen die Quote nicht künstlich erhöhen. Für Wedau zählen nur Werkstätten, die seit mindestens einem Jahr belegt sind. Wir würden diese Werte regelmäßig veröffentlichen. Sie zeigen, ob unsere Vorschläge vor Ort funktionieren.
-
-Eigene Planung.
-
-### Folie 14 - Alte Flächen weiter nutzen
-
-Unser Konzept ist realistisch, wenn die Stadt mit kleinen, überprüfbaren Schritten beginnt. Die Weiterbildung kann früh starten, weil es den Campus schon gibt. RheinOrt und Wedau sind schwieriger, weil Boden, Gebäude und Finanzierung viel ausmachen. Die Stadt kann steuern, wie sie Flächen entwickelt und wer sich daran beteiligt. Ob Unternehmen investieren und wie bezahlbar Wasserstoff wird, entscheidet sie nur zum Teil mit. Unsere Antwort auf die Leitfrage ist deshalb: Duisburg soll seine alten Industrieflächen und seine vorhandenen Betriebe nutzen, um neue Arbeit, bezahlbares Wohnen und klimaverträglichere Wege zu ermöglichen.
-
-Belege: [K], [S], [M], [H], [W]
-
-## Rückfragen
-
-- Warum Maßnahmen außerhalb Walsums? Der Kraftwerksstandort erklärt die Teilnahme am Förderprogramm. Neue Tätigkeiten entstehen stadtweit, beispielsweise in Wedau-Nord.
-
-- Warum diese Kostenspannen? Szenario für abgegrenzte Bausteine. Bodengutachten, Anbieterpreise und Betreiberverträge würden die Spannen eingrenzen.
-
-- Was bei kurzfristig knappem Geld? Frühe Kurse können weiterlaufen. Bauabschnitte verkleinern oder verschieben. Bodensicherheit und Wohnungsbindungen einhalten.
-
-- Welche Rolle spielt Wasserstoff? Direktreduktion kann mit geeignetem Wasserstoff die CO₂-Emissionen gegenüber der Hochofenroute senken. Verfügbarkeit und Herkunft beeinflussen den Einsatz.
 
 ## Sachquellen mit direkten Links
 
@@ -291,3 +208,12 @@ Belege: [K], [S], [M], [H], [W]
 - [Stadt Duisburg, RuhrtalRadweg/Stratmann: Foto Rheinorange](https://www.duisburg.de/tourismus/stadt_erleben/highlights/rheinorange)
 
 - [Geoportal Duisburg: Stadtgrenze](https://geoportal.duisburg.de/arcgisserver/rest/services/OpenData/OpenData/MapServer/7). Kartenausschnitt in EPSG:25832: 331400, 5694200 bis 354200, 5711300. Eigene Standortmarkierungen. Kraftwerk Walsum als Kontextpunkt (341168, 5711070,45, Quelle LVR KuLaDig [G]).
+
+## Weitere Bilder
+
+- [RheinPark in Hochfeld](assets/rheinpark-hochfeld.jpg)
+- [Baufeld der Direktreduktionsanlage](assets/direktreduktionsanlage-baufeld.jpg)
+- [Uferpromenade im RheinPark](assets/rheinpark-uferpromenade.jpg)
+- [Wohnhäuser in Hochfeld](assets/wohnen-in-hochfeld.jpg)
+- [Eröffnung des Campus Marxloh](assets/campus-marxloh-eroeffnung.jpg)
+- [Radfahrer an Rheinorange](assets/rheinorange.jpg)

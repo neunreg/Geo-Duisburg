@@ -12,21 +12,10 @@
 <body>
   <a class="skip" href="#slides">Zur Präsentation</a>
   <div class="deck">
-    <header class="top">
-      <a class="brand" href="#start">Duisburg <span>2045</span></a>
-      <div class="tools" hidden>
-        <button id="contents" type="button" aria-haspopup="dialog">Übersicht</button>
-        <button id="fullscreen" type="button" aria-pressed="false" title="Vollbild (F)" aria-label="Vollbild">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
-        </button>
-      </div>
-    </header>
-
     <main id="slides" tabindex="-1" aria-label="Präsentation Duisburg 2045">
       <section class="slide cover" id="start" aria-labelledby="title-start">
         <img src="../assets/rheinpark-hochfeld.jpg" alt="Blick aus dem RheinPark auf den Rhein und die Industriekulisse von Duisburg" fetchpriority="high">
         <div class="cover-text">
-          <p>Geographie · Klasse 13</p>
           <h1 id="title-start">Duisburg <em>2045</em></h1>
           <p>Stadtentwicklung im Strukturwandel</p>
         </div>
@@ -167,25 +156,6 @@
       </section>
     </main>
 
-    <footer class="controls" hidden aria-label="Foliensteuerung">
-      <div class="step">
-        <button class="arrow" id="previous" type="button" aria-label="Vorherige Folie" title="Vorherige Folie (←)">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
-        </button>
-        <button class="arrow" id="next" type="button" aria-label="Nächste Folie" title="Nächste Folie (→)">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
-        </button>
-      </div>
-      <progress id="progress" aria-label="Fortschritt"></progress>
-      <output id="position" aria-live="polite"></output>
-    </footer>
-    <dialog id="overview" aria-labelledby="overview-title">
-      <form method="dialog" class="dialog-header">
-        <h2 id="overview-title">Folienübersicht</h2>
-        <button aria-label="Übersicht schließen" value="close">×</button>
-      </form>
-      <ol id="chapters"></ol>
-    </dialog>
   </div>
 </body>
 </html>

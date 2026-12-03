@@ -170,11 +170,25 @@ p { line-height: 1.48; margin: 0; }
   font-weight: 800;
 }
 .cover h1 span { color: var(--accent-light); }
-.cover-sub {
+.cover-foot {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
   margin-top: .7rem;
+}
+.cover-sub {
   font-size: clamp(1rem, 1.7cqw, 1.35rem);
   color: rgba(255, 255, 255, .78);
   max-width: 46ch;
+}
+.swipe-hint {
+  font-size: .8rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--accent-light);
+  opacity: .85;
 }
 
 /* PHOTO SPLIT SLIDES (02 & 03) */

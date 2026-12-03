@@ -178,17 +178,19 @@
 
 - [Stahlwerk Duisburg](assets/stahlwerk-duisburg.jpg), Foto aus der Datei 241025_TKS_001.jpg.
 
-- [Walsum-Foto, Nutzeranhang entspricht der Bildquelle Stadt Duisburg](https://www.duisburg.de/microsites/wirtschaft/projekte-themen/Kohleausstieg-und-Strukturwandel.php.media/110582/251030_Walsum_05.jpg.scaled/a333a6465d5073a72321af50616c2a4d.jpg)
+- [Stadt Duisburg · Kraftwerk Walsum und Rheinfähre](https://www.duisburg.de/microsites/wirtschaft/projekte-themen/Kohleausstieg-und-Strukturwandel.php.media/110582/251030_Walsum_05.jpg)
 
 - [Stadt Duisburg: RheinPark von der Stadterneuerungsseite](https://www.duisburg.de/microsites/pbv/planen_bauen/integriertes-handlungskonzept-hochfeld/stadterneuerung-hochfeld)
 
 - [thyssenkrupp Steel: Baufeld der Direktreduktionsanlage](https://transformation.thyssenkrupp-steel.com/)
 
-- [Stadt Duisburg: Fassaden im Stadtteil Hochfeld](https://www.duisburg.de/microsites/pbv/planen_bauen/integriertes-handlungskonzept-hochfeld/der-stadtteil-hochfeld)
+- [Stadt Duisburg · Wohnhäuser in Hochfeld](https://www.duisburg.de/microsites/pbv/stadtteil-hochfeld/IMG_20220207_131029.jpg)
 
 - [Stadt Duisburg: Luftbild RheinOrt](https://www.duisburg.de/microsites/pbv/planen_bauen/rheinort)
 
 - [Stadt Duisburg: Campus Marxloh und Eröffnungsfoto, u. a. Tanja Pickartz](https://www.duisburg.de/microsites/campus_marxloh/rubrik3/030-Aktuelles)
+
+- [Stadt Duisburg · Foto der Campus-Eröffnung](https://www.duisburg.de/microsites/campus_marxloh/rubrik3/030-Aktuelles.php.media/126166/20260710-Campus-Marxloh-001.jpg)
 
 - [duisport: Foto logport I](https://duisport.de/logport-flaechen/)
 
@@ -201,7 +203,7 @@
 ## Weitere Bilder
 
 - [RheinPark in Hochfeld](assets/rheinpark-hochfeld.jpg)
-- [Baufeld der Direktreduktionsanlage](assets/direktreduktionsanlage-baufeld.jpg)
+- Baufeld der Direktreduktionsanlage · [Originalfoto](assets/direktreduktionsanlage-baufeld.jpg) · [ImageGen-Vergrößerung](assets/direktreduktionsanlage-baufeld-upscale.png)
 - [Uferpromenade im RheinPark](assets/rheinpark-uferpromenade.jpg)
 - [Wohnhäuser in Hochfeld](assets/wohnen-in-hochfeld.jpg)
 - [Eröffnung des Campus Marxloh](assets/campus-marxloh-eroeffnung.jpg)
